@@ -4,15 +4,11 @@
 
 # Hi 👋, I'm Prateek Verma
 
-### Computer Science Engineering Student | AI & ML Enthusiast
+### B.Tech CSE Student | AI & ML Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=900&lines=B.Tech+CSE+Student;Learning+AI+and+Machine+Learning;Building+Projects;Exploring+Open+Source;Growing+Every+Day" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=900&lines=B.Tech+CSE+Student;Learning+AI+and+Machine+Learning;Building+Real-World+Projects;Exploring+Open+Source;Growing+Every+Day" />
 
 <br>
-
-<a href="mailto:vrprateek.18@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
 
 <a href="https://www.linkedin.com/in/prateek-verma-7947b6369">
 <img src="https://img.shields.io/badge/LinkedIn-Prateek_Verma-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
@@ -28,11 +24,11 @@
 
 # 🚀 About Me
 
-🎓 B.Tech Computer Science Engineering Student
+🎓 B.Tech Computer Science Engineering Student 
 
 💡 Interested in Artificial Intelligence, Machine Learning and Data Science
 
-🌱 Currently learning Python, Machine Learning and GitHub
+🌱 Currently learning Python, Machine Learning, Data Science and GitHub
 
 🚀 Building projects to improve my problem-solving and development skills
 
@@ -45,14 +41,14 @@
 # 🌱 Currently Learning
 
 - Python
-- C++
+- Java (DSA)
 - Git & GitHub
 - Machine Learning Basics
 - Data Science Fundamentals
 
 ---
 
-# 🎯 Learning Journey
+# 📚 Learning Journey
 
 ✅ Git & GitHub
 
@@ -72,7 +68,7 @@
 
 ## 🌍 E2FIX – Environmental Evaluation System
 
-An environmental analysis system that evaluates environmental impact using factors such as AQI, waste management and sustainability metrics.
+Environmental analysis platform designed to evaluate environmental conditions using AQI, waste management and sustainability indicators.
 
 ### Features
 - AQI Analysis
@@ -85,23 +81,23 @@ An environmental analysis system that evaluates environmental impact using facto
 
 ## 🎬 Bollywood Movie Recommendation System
 
-A machine learning project that recommends similar Bollywood movies using content-based filtering.
+Machine learning project that recommends similar Bollywood movies using content-based filtering.
 
 ### Features
-- Movie Similarity Analysis
 - Recommendation Engine
+- Similarity Analysis
 - Data Processing with Python
 
 ---
 
 ## 🤖 AI Bunk Prediction Project
 
-A machine learning project that predicts whether a student is likely to attend or bunk classes.
+Machine learning project focused on attendance prediction and student behavior analysis.
 
 ### Features
 - Data Analysis
 - Prediction Model
-- Visualization
+- Data Visualization
 
 ---
 
@@ -148,29 +144,32 @@ A machine learning project that predicts whether a student is likely to attend o
 # 🎯 Current Focus
 
 ```yaml
+Learning:
+  - Python
+  - Machine Learning
+  - Data Science
 
 Building:
+  - E2FIX
   - AI Projects
-  - Environmental Solutions
-  - Problem Solving Projects
+  - Personal Portfolio
 
 Exploring:
   - Open Source
   - Hackathons
   - GitHub Collaboration
 
-Current Goal:
-  - Build Strong Technical Skills
-  - Create Meaningful Projects
+Current Focus:
+  - Learning Consistently
+  - Building Real-World Projects
+  - Improving Problem Solving
 ```
+
+---
 
 # 🌐 Connect With Me
 
 <div align="center">
-
-<a href="mailto:vrprateek.18@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
-</a>
 
 <a href="https://www.linkedin.com/in/prateek-verma-7947b6369">
 <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
