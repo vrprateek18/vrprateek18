@@ -38,12 +38,6 @@
 - Data Science
 - Git & GitHub
 
-🎯 2026 Goals:
-- Participate in SIH
-- Contribute to Open Source
-- Prepare for GSoC
-- Build Real-World AI Projects
-
 ⚡ Fun Fact:
 I believe learning by building projects is the fastest way to grow.
 
