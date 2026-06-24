@@ -1,16 +1,47 @@
-## Hi there 👋
+<h1 align="center">Hi 👋, I'm Prateek Verma</h1>
 
-<!--
-**vrprateek18/vrprateek18** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+<h3 align="center">Computer Science Student | AI & Machine Learning Enthusiast</h3>
 
-Here are some ideas to get you started:
+---
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🚀 About Me
+
+- 🎓 B.Tech CSE Student
+- 🌱 Currently learning AI, Machine Learning & Data Science
+- 💻 Exploring Open Source and GitHub
+- 🏆 Interested in Hackathons & GSoC
+- 📫 Reach me: vrprateek.18@gmail.com
+
+---
+
+### 🛠️ Skills
+
+- Python
+- C++
+- Git & GitHub
+- Machine Learning
+- Data Analysis
+- Streamlit
+
+---
+
+### 📂 Featured Projects
+
+- 🎬 Bollywood Movie Recommendation System
+- 🤖 AI Bunk Prediction Project
+- 🌍 E2FIX Environmental Evaluation System
+
+---
+
+### 🌐 Connect With Me
+
+LinkedIn:
+www.linkedin.com/in/prateek-verma-7947b6369
+
+---
+
+### 📈 GitHub Stats
+
+![Stats](https://github-readme-stats.vercel.app/api?username=vrprateek18&show_icons=true)
+
+![Streak](https://github-readme-streak-stats.herokuapp.com/?user=vrprateek18)
