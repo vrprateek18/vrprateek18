@@ -2,11 +2,11 @@
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=180&section=header"/>
 
-# Hi, I'm Prateek Verma 🚀
+# Hi 👋, I'm Prateek Verma
 
-### AI & Machine Learning Enthusiast | CSE Student | Building the Future
+### Computer Science Engineering Student | AI & ML Enthusiast
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=900&lines=Computer+Science+Student;Learning+AI+%26+Machine+Learning;Open+Source+Enthusiast;Future+AI+Engineer" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=24&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=900&lines=B.Tech+CSE+Student;Learning+AI+and+Machine+Learning;Building+Projects;Exploring+Open+Source;Growing+Every+Day" />
 
 <br>
 
@@ -30,46 +30,41 @@
 
 🎓 B.Tech Computer Science Engineering Student
 
-💡 Passionate about AI, Machine Learning and Data Science
+💡 Interested in Artificial Intelligence, Machine Learning and Data Science
 
-🌱 Currently Learning:
-- Python
-- Machine Learning
-- Data Science
-- Git & GitHub
+🌱 Currently learning Python, Machine Learning and GitHub
 
-⚡ Fun Fact:
-I believe learning by building projects is the fastest way to grow.
+🚀 Building projects to improve my problem-solving and development skills
+
+🏆 Interested in Hackathons, Open Source and Real-World Projects
+
+🎯 Working towards building strong skills in AI, Machine Learning and Software Development
 
 ---
 
-# 🛠 Tech Stack
+# 🌱 Currently Learning
 
-### Languages
+- Python
+- C++
+- Git & GitHub
+- Machine Learning Basics
+- Data Science Fundamentals
 
-<p>
-<img src="https://skillicons.dev/icons?i=python,cpp,c,java,javascript" />
-</p>
+---
 
-### Data Science & AI
+# 🎯 Learning Journey
 
-<p>
-<img src="https://skillicons.dev/icons?i=python" />
-<img src="https://go-skill-icons.vercel.app/api/icons?i=pandas" />
-<img src="https://go-skill-icons.vercel.app/api/icons?i=numpy" />
-</p>
+✅ Git & GitHub
 
-### Web Development
+✅ Python
 
-<p>
-<img src="https://skillicons.dev/icons?i=html,css,js" />
-</p>
+🔄 Machine Learning
 
-### Tools
+🔄 Data Science
 
-<p>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,linux" />
-</p>
+⏳ Open Source Contribution
+
+⏳ Deep Learning
 
 ---
 
@@ -77,30 +72,40 @@ I believe learning by building projects is the fastest way to grow.
 
 ## 🌍 E2FIX – Environmental Evaluation System
 
-- Environmental Score Prediction
+An environmental analysis system that evaluates environmental impact using factors such as AQI, waste management and sustainability metrics.
+
+### Features
 - AQI Analysis
-- Carbon Saving Tracking
-- Streamlit Dashboard
+- Environmental Score Calculation
+- Waste Tracking
+- Carbon Saving Insights
+- Interactive Dashboard
 
 ---
 
 ## 🎬 Bollywood Movie Recommendation System
 
-- Content-Based Recommendation
-- Similar Movie Suggestions
-- Machine Learning Based
+A machine learning project that recommends similar Bollywood movies using content-based filtering.
+
+### Features
+- Movie Similarity Analysis
+- Recommendation Engine
+- Data Processing with Python
 
 ---
 
 ## 🤖 AI Bunk Prediction Project
 
-- Student Attendance Prediction
-- Machine Learning Algorithms
-- Data Analysis & Visualization
+A machine learning project that predicts whether a student is likely to attend or bunk classes.
+
+### Features
+- Data Analysis
+- Prediction Model
+- Visualization
 
 ---
 
-# 📈 GitHub Analytics
+# 📈 GitHub Statistics
 
 <div align="center">
 
@@ -143,23 +148,20 @@ I believe learning by building projects is the fastest way to grow.
 # 🎯 Current Focus
 
 ```yaml
-Learning:
-  - Machine Learning
-  - Data Science
-  - Python Development
 
 Building:
-  - E2FIX
   - AI Projects
-  - Open Source Portfolio
+  - Environmental Solutions
+  - Problem Solving Projects
 
 Exploring:
-  - Artificial Intelligence
+  - Open Source
   - Hackathons
-  - GSoC
+  - GitHub Collaboration
 
-Goal:
-  - Become an AI Engineer
+Current Goal:
+  - Build Strong Technical Skills
+  - Create Meaningful Projects
 ```
 
 # 🌐 Connect With Me
@@ -184,7 +186,7 @@ Goal:
 
 <div align="center">
 
-### 💜 Code • Learn • Build • Repeat
+### 💜 Consistency Beats Talent
 
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer"/>
 
